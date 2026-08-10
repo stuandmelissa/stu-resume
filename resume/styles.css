@@ -28,8 +28,8 @@
   --paper: #ffffff;
   --page-w: 8.5in;
   --page-h: 11in;
-  --pad-x: 0.68in;
-  --pad-y: 0.52in;
+  --pad-x: 0.66in;
+  --pad-y: 0.46in;
 }
 
 * {
@@ -65,7 +65,7 @@ body {
   min-height: var(--page-h);
   height: var(--page-h);
   margin: 0 auto;
-  padding: var(--pad-y) var(--pad-x) 0.42in;
+  padding: var(--pad-y) var(--pad-x) 0.38in;
   background: var(--paper);
   box-shadow: 0 16px 48px rgba(16, 20, 18, 0.1);
   overflow: hidden;
@@ -87,7 +87,7 @@ body {
   justify-content: space-between;
   align-items: center;
   gap: 0.3in;
-  padding: 0 0 0.18in 0.02in;
+  padding: 0 0 0.14in 0.02in;
 }
 
 .eyebrow {
@@ -102,7 +102,7 @@ body {
 .header h1 {
   font-family: "Fraunces", Georgia, serif;
   font-weight: 700;
-  font-size: 32pt;
+  font-size: 30pt;
   line-height: 0.95;
   letter-spacing: -0.035em;
   color: var(--ink);
@@ -147,8 +147,8 @@ body {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 0;
-  margin: 0 0 0.2in;
-  padding: 0.16in 0;
+  margin: 0 0 0.15in;
+  padding: 0.12in 0;
   border-top: 1px solid var(--rule-strong);
   border-bottom: 1px solid var(--rule);
 }
@@ -193,19 +193,19 @@ body {
 
 /* —— Leadership Profile —— */
 .profile {
-  padding: 0 0 0.2in;
+  padding: 0 0 0.14in;
   border-bottom: 1px solid var(--rule);
-  margin-bottom: 0.2in;
+  margin-bottom: 0.14in;
 }
 
 .profile h2 {
-  margin-bottom: 0.12in;
+  margin-bottom: 0.08in;
 }
 
 .profile ol {
   list-style: none;
   display: grid;
-  gap: 0.11in;
+  gap: 0.07in;
 }
 
 .profile li {
@@ -233,7 +233,7 @@ body {
 
 /* —— Experience —— */
 .experience {
-  margin-bottom: 0.14in;
+  margin-bottom: 0.1in;
 }
 
 .section-label {
@@ -241,8 +241,8 @@ body {
   justify-content: space-between;
   align-items: flex-end;
   gap: 0.2in;
-  margin-bottom: 0.16in;
-  padding-bottom: 0.09in;
+  margin-bottom: 0.12in;
+  padding-bottom: 0.07in;
   border-bottom: 1px solid var(--rule);
 }
 
@@ -265,29 +265,29 @@ body {
 
 .themes {
   display: grid;
-  gap: 0.2in;
+  gap: 0.13in;
 }
 
 .theme h3 {
   font-family: "Fraunces", Georgia, serif;
-  font-size: 12.25pt;
+  font-size: 11.5pt;
   font-weight: 650;
   letter-spacing: -0.015em;
   color: var(--ink);
-  margin-bottom: 0.055in;
+  margin-bottom: 0.04in;
 }
 
 .theme ul {
   list-style: none;
   display: grid;
-  gap: 0.055in;
+  gap: 0.04in;
 }
 
 .theme li {
   position: relative;
   padding-left: 0.15in;
-  font-size: 9.45pt;
-  line-height: 1.4;
+  font-size: 9.2pt;
+  line-height: 1.35;
   color: var(--ink);
   max-width: 7.2in;
 }
@@ -304,7 +304,7 @@ body {
 
 /* —— Previous Experience —— */
 .earlier {
-  padding: 0.15in 0 0.16in;
+  padding: 0.11in 0 0.12in;
   border-top: 1px solid var(--rule);
   margin-bottom: 0;
 }
