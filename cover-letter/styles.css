@@ -1,0 +1,214 @@
+/* Matching cover letter — same system as resume */
+
+@font-face {
+  font-family: "Fraunces";
+  src: url("../resume/fonts/Fraunces.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Figtree";
+  src: url("../resume/fonts/Figtree.ttf") format("truetype");
+  font-weight: 300 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  --ink: #101412;
+  --ink-2: #2c3331;
+  --muted: #66736f;
+  --rule: #dce3e0;
+  --rule-strong: #101412;
+  --teal: #0b6b6e;
+  --teal-soft: #e6f2f2;
+  --paper: #ffffff;
+  --page-w: 8.5in;
+  --page-h: 11in;
+  --pad-x: 0.68in;
+  --pad-y: 0.42in;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+@page {
+  size: Letter;
+  margin: 0;
+}
+
+html,
+body {
+  background: #e8eeec;
+  color: var(--ink);
+  font-family: "Figtree", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 9.9pt;
+  line-height: 1.42;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+body {
+  min-height: 100vh;
+  padding: 28px 14px;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.page {
+  position: relative;
+  width: var(--page-w);
+  min-height: var(--page-h);
+  height: var(--page-h);
+  margin: 0 auto;
+  padding: var(--pad-y) var(--pad-x) 0.36in;
+  background: var(--paper);
+  box-shadow: 0 16px 48px rgba(16, 20, 18, 0.1);
+  overflow: hidden;
+}
+
+.page::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 5px;
+  background: var(--teal);
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 0.25in;
+  padding: 0 0 0.12in 0.02in;
+  border-bottom: 1px solid var(--rule-strong);
+  margin-bottom: 0.14in;
+}
+
+.eyebrow {
+  font-size: 7.6pt;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--teal);
+  margin-bottom: 0.06in;
+}
+
+.header h1 {
+  font-family: "Fraunces", Georgia, serif;
+  font-weight: 700;
+  font-size: 24pt;
+  line-height: 0.95;
+  letter-spacing: -0.03em;
+}
+
+.role {
+  margin-top: 0.06in;
+  font-size: 10.5pt;
+  font-weight: 650;
+}
+
+.meta {
+  text-align: right;
+  font-size: 8.8pt;
+  line-height: 1.45;
+  color: var(--muted);
+  font-weight: 500;
+  padding-top: 0.18in;
+}
+
+.letter-meta {
+  margin-bottom: 0.12in;
+  font-size: 9.4pt;
+  line-height: 1.35;
+  color: var(--ink-2);
+}
+
+.letter-meta .date {
+  margin-top: 0.06in;
+  color: var(--muted);
+  font-size: 8.8pt;
+}
+
+.letter {
+  display: grid;
+  gap: 0.085in;
+  max-width: 6.85in;
+}
+
+.letter p {
+  color: var(--ink);
+  font-size: 9.7pt;
+  line-height: 1.4;
+}
+
+.signoff {
+  margin-top: 0.04in;
+  font-weight: 650;
+}
+
+.footer {
+  margin-top: 0.14in;
+  padding-top: 0.1in;
+  border-top: 2px solid var(--teal);
+  display: flex;
+  justify-content: space-between;
+  gap: 0.2in;
+  font-size: 7.4pt;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--teal);
+}
+
+@media screen and (max-width: 900px) {
+  body {
+    padding: 0;
+    background: var(--paper);
+  }
+
+  .page {
+    width: 100%;
+    min-height: 100vh;
+    height: auto;
+    box-shadow: none;
+    padding: 32px 24px 36px 28px;
+  }
+
+  .header,
+  .footer {
+    flex-direction: column;
+    gap: 0.12in;
+  }
+
+  .meta {
+    text-align: left;
+    padding-top: 0;
+  }
+}
+
+@media print {
+  html,
+  body {
+    background: none;
+    padding: 0;
+  }
+
+  .page {
+    box-shadow: none;
+    width: var(--page-w);
+    min-height: var(--page-h);
+    height: var(--page-h);
+    margin: 0;
+  }
+}

@@ -1,0 +1,358 @@
+/* Stu Williams — internal Director brief
+   Distinctive without decoration: hierarchy, rhythm, one teal accent */
+
+@font-face {
+  font-family: "Fraunces";
+  src: url("fonts/Fraunces.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Figtree";
+  src: url("fonts/Figtree.ttf") format("truetype");
+  font-weight: 300 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  --ink: #101412;
+  --ink-2: #2c3331;
+  --muted: #66736f;
+  --rule: #dce3e0;
+  --rule-strong: #101412;
+  --teal: #0b6b6e;
+  --teal-soft: #e6f2f2;
+  --paper: #ffffff;
+  --page-w: 8.5in;
+  --page-h: 11in;
+  --pad-x: 0.66in;
+  --pad-y: 0.46in;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+@page {
+  size: Letter;
+  margin: 0;
+}
+
+html,
+body {
+  background: #e8eeec;
+  color: var(--ink);
+  font-family: "Figtree", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 9.6pt;
+  line-height: 1.38;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+body {
+  min-height: 100vh;
+  padding: 28px 14px;
+}
+
+.page {
+  position: relative;
+  width: var(--page-w);
+  min-height: var(--page-h);
+  height: var(--page-h);
+  margin: 0 auto;
+  padding: var(--pad-y) var(--pad-x) 0.38in;
+  background: var(--paper);
+  box-shadow: 0 16px 48px rgba(16, 20, 18, 0.1);
+  overflow: hidden;
+}
+
+.page::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 5px;
+  background: var(--teal);
+}
+
+/* —— Header —— */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.3in;
+  padding: 0 0 0.16in 0.02in;
+  border-bottom: 1px solid var(--rule-strong);
+  margin-bottom: 0.16in;
+}
+
+.eyebrow {
+  font-size: 7.6pt;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--teal);
+  margin-bottom: 0.07in;
+}
+
+.header h1 {
+  font-family: "Fraunces", Georgia, serif;
+  font-weight: 700;
+  font-size: 30pt;
+  line-height: 0.95;
+  letter-spacing: -0.035em;
+  color: var(--ink);
+}
+
+.role {
+  margin-top: 0.08in;
+  font-size: 11pt;
+  font-weight: 650;
+  letter-spacing: -0.012em;
+  color: var(--ink);
+}
+
+.meta-line {
+  margin-top: 0.035in;
+  font-size: 9pt;
+  font-weight: 500;
+  color: var(--muted);
+}
+
+.portrait {
+  width: 0.88in;
+  height: 0.88in;
+  border-radius: 50%;
+  overflow: hidden;
+  flex-shrink: 0;
+  border: 2px solid var(--teal);
+  box-shadow: 0 0 0 4px var(--teal-soft);
+  background: var(--teal-soft);
+}
+
+.portrait img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 18%;
+  display: block;
+}
+
+/* —— Section labels —— */
+.profile h2,
+.section-label h2,
+.earlier h2,
+.footer h2 {
+  font-family: "Figtree", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 7.7pt;
+  font-weight: 750;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--teal);
+}
+
+/* —— Leadership Profile —— */
+.profile {
+  padding: 0.16in 0 0.14in;
+  border-bottom: 1px solid var(--rule);
+  margin-bottom: 0.14in;
+}
+
+.profile h2 {
+  margin-bottom: 0.08in;
+}
+
+.profile ul {
+  list-style: none;
+  display: grid;
+  gap: 0.07in;
+}
+
+.profile li {
+  position: relative;
+  padding-left: 0.15in;
+  font-size: 9.55pt;
+  line-height: 1.4;
+  color: var(--ink-2);
+  max-width: 7.1in;
+}
+
+.profile li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.48em;
+  width: 5px;
+  height: 1.5px;
+  background: var(--teal);
+}
+
+/* —— Experience —— */
+.experience {
+  margin-bottom: 0.1in;
+}
+
+.section-label {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 0.2in;
+  margin-bottom: 0.12in;
+  padding-bottom: 0.07in;
+  border-bottom: 1px solid var(--rule);
+}
+
+.section-label .scope {
+  margin-top: 0.035in;
+  font-size: 8.2pt;
+  font-weight: 500;
+  color: var(--muted);
+  max-width: 5.4in;
+  line-height: 1.3;
+}
+
+.section-label .dates {
+  font-size: 8.5pt;
+  font-weight: 650;
+  color: var(--ink);
+  white-space: nowrap;
+  padding-bottom: 0.01in;
+}
+
+.themes {
+  display: grid;
+  gap: 0.13in;
+}
+
+.theme h3 {
+  font-family: "Fraunces", Georgia, serif;
+  font-size: 11.5pt;
+  font-weight: 650;
+  letter-spacing: -0.015em;
+  color: var(--ink);
+  margin-bottom: 0.04in;
+}
+
+.theme ul {
+  list-style: none;
+  display: grid;
+  gap: 0.04in;
+}
+
+.theme li {
+  position: relative;
+  padding-left: 0.15in;
+  font-size: 9.2pt;
+  line-height: 1.35;
+  color: var(--ink);
+  max-width: 7.2in;
+}
+
+.theme li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.48em;
+  width: 5px;
+  height: 1.5px;
+  background: var(--teal);
+}
+
+/* —— Previous Experience —— */
+.earlier {
+  padding: 0.11in 0 0.12in;
+  border-top: 1px solid var(--rule);
+  margin-bottom: 0;
+}
+
+.earlier h2 {
+  margin-bottom: 0.05in;
+}
+
+.earlier p {
+  font-size: 9.2pt;
+  line-height: 1.38;
+  color: var(--ink-2);
+  max-width: 7.1in;
+}
+
+/* —— Footer band —— */
+.footer {
+  display: grid;
+  grid-template-columns: 1.55fr 1fr;
+  gap: 0.3in;
+  padding-top: 0.14in;
+  border-top: 2px solid var(--teal);
+}
+
+.footer h2 {
+  margin-bottom: 0.05in;
+}
+
+.footer p {
+  font-size: 9.1pt;
+  line-height: 1.38;
+  color: var(--ink);
+  font-weight: 500;
+}
+
+/* —— Screen / print —— */
+@media screen and (max-width: 900px) {
+  body {
+    padding: 0;
+    background: var(--paper);
+  }
+
+  .page {
+    width: 100%;
+    height: auto;
+    min-height: 100vh;
+    box-shadow: none;
+    padding: 32px 24px 36px 28px;
+  }
+
+  .header {
+    align-items: flex-start;
+  }
+
+  .section-label {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .section-label .dates {
+    white-space: normal;
+  }
+
+  .footer {
+    grid-template-columns: 1fr;
+    gap: 0.14in;
+  }
+
+  .page {
+    height: auto;
+  }
+}
+
+@media print {
+  html,
+  body {
+    background: none;
+    padding: 0;
+    width: var(--page-w);
+    height: var(--page-h);
+  }
+
+  .page {
+    box-shadow: none;
+    width: var(--page-w);
+    height: var(--page-h);
+    margin: 0;
+  }
+}
