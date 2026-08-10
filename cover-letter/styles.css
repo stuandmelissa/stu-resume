@@ -27,8 +27,8 @@
   --paper: #ffffff;
   --page-w: 8.5in;
   --page-h: 11in;
-  --pad-x: 0.72in;
-  --pad-y: 0.52in;
+  --pad-x: 0.68in;
+  --pad-y: 0.42in;
 }
 
 * {
@@ -47,8 +47,8 @@ body {
   background: #e8eeec;
   color: var(--ink);
   font-family: "Figtree", "Helvetica Neue", Helvetica, Arial, sans-serif;
-  font-size: 10.15pt;
-  line-height: 1.48;
+  font-size: 9.9pt;
+  line-height: 1.42;
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
 }
@@ -69,12 +69,10 @@ a {
   min-height: var(--page-h);
   height: var(--page-h);
   margin: 0 auto;
-  padding: var(--pad-y) var(--pad-x) 0.42in;
+  padding: var(--pad-y) var(--pad-x) 0.36in;
   background: var(--paper);
   box-shadow: 0 16px 48px rgba(16, 20, 18, 0.1);
   overflow: hidden;
-  display: flex;
-  flex-direction: column;
 }
 
 .page::before {
@@ -92,9 +90,9 @@ a {
   justify-content: space-between;
   align-items: flex-start;
   gap: 0.25in;
-  padding: 0 0 0.16in 0.02in;
+  padding: 0 0 0.12in 0.02in;
   border-bottom: 1px solid var(--rule-strong);
-  margin-bottom: 0.2in;
+  margin-bottom: 0.14in;
 }
 
 .eyebrow {
@@ -109,7 +107,7 @@ a {
 .header h1 {
   font-family: "Fraunces", Georgia, serif;
   font-weight: 700;
-  font-size: 26pt;
+  font-size: 24pt;
   line-height: 0.95;
   letter-spacing: -0.03em;
 }
@@ -130,43 +128,43 @@ a {
 }
 
 .letter-meta {
-  margin-bottom: 0.18in;
-  font-size: 9.7pt;
-  line-height: 1.4;
+  margin-bottom: 0.12in;
+  font-size: 9.4pt;
+  line-height: 1.35;
   color: var(--ink-2);
 }
 
 .letter-meta .date {
-  margin-top: 0.08in;
+  margin-top: 0.06in;
   color: var(--muted);
-  font-size: 9pt;
+  font-size: 8.8pt;
 }
 
 .letter {
   display: grid;
-  gap: 0.105in;
-  max-width: 6.75in;
-  flex: 1;
+  gap: 0.085in;
+  max-width: 6.85in;
 }
 
 .letter p {
   color: var(--ink);
-  font-size: 10.05pt;
-  line-height: 1.45;
+  font-size: 9.7pt;
+  line-height: 1.4;
 }
 
 .signoff {
-  margin-top: 0.06in;
+  margin-top: 0.04in;
+  font-weight: 650;
 }
 
 .footer {
-  margin-top: auto;
-  padding-top: 0.16in;
+  margin-top: 0.14in;
+  padding-top: 0.1in;
   border-top: 2px solid var(--teal);
   display: flex;
   justify-content: space-between;
   gap: 0.2in;
-  font-size: 7.6pt;
+  font-size: 7.4pt;
   font-weight: 700;
   letter-spacing: 0.08em;
   text-transform: uppercase;
