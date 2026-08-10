@@ -17,17 +17,18 @@
 }
 
 :root {
-  --ink: #111111;
-  --ink-2: #2a2a2a;
-  --muted: #5c5c5c;
-  --rule: #e4e4e4;
-  --rule-strong: #111111;
-  --teal: #0d7377;
+  --ink: #101412;
+  --ink-2: #2c3331;
+  --muted: #66736f;
+  --rule: #dce3e0;
+  --rule-strong: #101412;
+  --teal: #0b6b6e;
+  --teal-soft: #e6f2f2;
   --paper: #ffffff;
   --page-w: 8.5in;
   --page-h: 11in;
-  --pad-x: 0.78in;
-  --pad-y: 0.65in;
+  --pad-x: 0.72in;
+  --pad-y: 0.52in;
 }
 
 * {
@@ -43,18 +44,18 @@
 
 html,
 body {
-  background: #f0f0f0;
+  background: #e8eeec;
   color: var(--ink);
   font-family: "Figtree", "Helvetica Neue", Helvetica, Arial, sans-serif;
-  font-size: 10.5pt;
-  line-height: 1.55;
+  font-size: 10.15pt;
+  line-height: 1.48;
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
 }
 
 body {
   min-height: 100vh;
-  padding: 32px 16px;
+  padding: 28px 14px;
 }
 
 a {
@@ -63,87 +64,111 @@ a {
 }
 
 .page {
+  position: relative;
   width: var(--page-w);
   min-height: var(--page-h);
+  height: var(--page-h);
   margin: 0 auto;
-  padding: var(--pad-y) var(--pad-x);
+  padding: var(--pad-y) var(--pad-x) 0.42in;
   background: var(--paper);
-  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.08);
+  box-shadow: 0 16px 48px rgba(16, 20, 18, 0.1);
+  overflow: hidden;
   display: flex;
   flex-direction: column;
+}
+
+.page::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 5px;
+  background: var(--teal);
 }
 
 .header {
   display: flex;
   justify-content: space-between;
   align-items: flex-start;
-  padding-bottom: 0.24in;
+  gap: 0.25in;
+  padding: 0 0 0.16in 0.02in;
   border-bottom: 1px solid var(--rule-strong);
-  margin-bottom: 0.28in;
+  margin-bottom: 0.2in;
+}
+
+.eyebrow {
+  font-size: 7.6pt;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--teal);
+  margin-bottom: 0.06in;
 }
 
 .header h1 {
   font-family: "Fraunces", Georgia, serif;
-  font-weight: 650;
-  font-size: 24pt;
-  line-height: 1;
+  font-weight: 700;
+  font-size: 26pt;
+  line-height: 0.95;
   letter-spacing: -0.03em;
 }
 
 .role {
-  margin-top: 0.07in;
+  margin-top: 0.06in;
   font-size: 10.5pt;
-  font-weight: 600;
+  font-weight: 650;
 }
 
 .meta {
   text-align: right;
-  font-size: 9pt;
+  font-size: 8.8pt;
   line-height: 1.45;
   color: var(--muted);
   font-weight: 500;
+  padding-top: 0.18in;
 }
 
 .letter-meta {
-  margin-bottom: 0.28in;
-  font-size: 10pt;
-  line-height: 1.45;
+  margin-bottom: 0.18in;
+  font-size: 9.7pt;
+  line-height: 1.4;
   color: var(--ink-2);
 }
 
 .letter-meta .date {
-  margin-top: 0.12in;
+  margin-top: 0.08in;
   color: var(--muted);
-  font-size: 9.5pt;
+  font-size: 9pt;
 }
 
 .letter {
   display: grid;
-  gap: 0.16in;
-  max-width: 6.6in;
+  gap: 0.105in;
+  max-width: 6.75in;
+  flex: 1;
 }
 
 .letter p {
   color: var(--ink);
-  font-size: 10.5pt;
-  line-height: 1.55;
+  font-size: 10.05pt;
+  line-height: 1.45;
 }
 
 .signoff {
-  margin-top: 0.12in;
-  line-height: 1.6;
+  margin-top: 0.06in;
 }
 
 .footer {
   margin-top: auto;
-  padding-top: 0.28in;
-  border-top: 1px solid var(--rule);
+  padding-top: 0.16in;
+  border-top: 2px solid var(--teal);
   display: flex;
   justify-content: space-between;
   gap: 0.2in;
-  font-size: 8pt;
-  font-weight: 600;
-  letter-spacing: 0.06em;
+  font-size: 7.6pt;
+  font-weight: 700;
+  letter-spacing: 0.08em;
   text-transform: uppercase;
   color: var(--teal);
 }
@@ -157,8 +182,9 @@ a {
   .page {
     width: 100%;
     min-height: 100vh;
+    height: auto;
     box-shadow: none;
-    padding: 36px 28px;
+    padding: 32px 24px 36px 28px;
   }
 
   .header,
@@ -169,6 +195,7 @@ a {
 
   .meta {
     text-align: left;
+    padding-top: 0;
   }
 }
 
@@ -183,6 +210,7 @@ a {
     box-shadow: none;
     width: var(--page-w);
     min-height: var(--page-h);
+    height: var(--page-h);
     margin: 0;
   }
 }
